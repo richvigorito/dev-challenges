@@ -1,0 +1,91 @@
+{
+  "topic": "romanian",
+  "translations": [
+    {
+      "source": "english",
+      "phrases": {
+        "hi": "Salut",
+        "hello": "Salut",
+        "good bye": "La revedere",
+        "thank you": "Mulțumesc",
+        "please": "Te rog",
+        "you're welcome": "Cu plăcere",
+        "yes": "Da",
+        "no": "Nu",
+        "good morning": "Bună dimineața",
+        "good night": "Noapte bună",
+        "how are you": "Ce mai faci?",
+        "what is your name": "Cum te numești?",
+        "my name is": "Mă numesc",
+        "nice to meet you": "Încântat de cunoștință",
+        "excuse me": "Scuzați-mă",
+        "sorry": "Îmi pare rău",
+        "help": "Ajutor",
+        "where is the bathroom": "Unde este baia?",
+        "how much does it cost": "Cât costă?",
+        "i dont understand": "Nu înțeleg",
+        "can you repeat that": "Poți repeta?",
+        "i love you": "Te iubesc",
+        "goodbye": "Pa pa",
+        "goodbye goodbye": "Pa pa",
+        "see you later": "Ne vedem mai târziu"
+      }
+    },
+    {
+      "source": "italian",
+      "phrases": {
+        "ciao": "Salut",
+        "arrivederci": "La revedere",
+        "grazie": "Mulțumesc",
+        "per favore": "Te rog",
+        "prego": "Cu plăcere",
+        "sì": "Da",
+        "no": "Nu",
+        "buongiorno": "Bună dimineața",
+        "buonanotte": "Noapte bună",
+        "come stai?": "Ce mai faci?",
+        "come ti chiami?": "Cum te numești?",
+        "mi chiamo": "Mă numesc",
+        "piacere di conoscerti": "Încântat de cunoștință",
+        "mi scusi": "Scuzați-mă",
+        "mi dispiace": "Îmi pare rău",
+        "aiuto": "Ajutor",
+        "dov'è il bagno?": "Unde este baia?",
+        "quanto costa?": "Cât costă?",
+        "non capisco": "Nu înțeleg",
+        "puoi ripetere?": "Poți repeta?",
+        "ti amo": "Te iubesc",
+        "ciao ciao": "Pa pa",
+        "a dopo": "Ne vedem mai târziu"
+      }
+    },
+    {
+      "source": "spanish",
+      "phrases": {
+        "hola": "Salut",
+        "adiós": "La revedere",
+        "gracias": "Mulțumesc",
+        "por favor": "Te rog",
+        "de nada": "Cu plăcere",
+        "sí": "Da",
+        "no": "Nu",
+        "buenos días": "Bună dimineața",
+        "buenas noches": "Noapte bună",
+        "¿cómo estás?": "Ce mai faci?",
+        "¿cómo te llamas?": "Cum te numești?",
+        "me llamo": "Mă numesc",
+        "mucho gusto": "Încântat de cunoștință",
+        "disculpe": "Scuzați-mă",
+        "lo siento": "Îmi pare rău",
+        "ayuda": "Ajutor",
+        "¿dónde está el baño?": "Unde este baia?",
+        "¿cuánto cuesta?": "Cât costă?",
+        "no entiendo": "Nu înțeleg",
+        "¿puedes repetir eso?": "Poți repeta?",
+        "te amo": "Te iubesc",
+        "adiós adiós": "Pa pa",
+        "hasta luego": "Ne vedem mai târziu"
+      }
+    }
+  ]
+}

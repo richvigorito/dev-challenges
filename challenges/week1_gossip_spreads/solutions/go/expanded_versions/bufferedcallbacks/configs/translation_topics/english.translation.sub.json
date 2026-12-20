@@ -1,0 +1,33 @@
+{
+  "topic": "english",
+  "translations": [
+    {
+      "source": "dutch",
+      "phrases": {
+	"hallo": "Hello",
+	"tot ziens": "Goodbye",
+	"dank je": "Thank you",
+	"alsjeblieft": "Please",
+	"graag gedaan": "You're welcome",
+	"ja": "Yes",
+	"nee": "No",
+	"goedemorgen": "Good morning",
+	"goedenavond": "Good night",
+	"hoe gaat het met je?": "How are you?",
+	"hoe heet je?": "What is your name?",
+	"ik heet": "My name is",
+	"aangenaam kennis te maken": "Nice to meet you",
+	"pardon": "Excuse me",
+	"sorry": "Sorry",
+	"help": "Help",
+	"waar is de badkamer?": "Where is the bathroom?",
+	"hoeveel kost het?": "How much does it cost?",
+	"ik begrijp het niet": "I don't understand",
+	"kun je dat herhalen?": "Can you repeat that?",
+	"ik hou van jou": "I love you",
+	"tot ziens tot ziens": "Goodbye Goodbye",
+	"tot later": "See you later"
+      }
+    }
+  ]
+}

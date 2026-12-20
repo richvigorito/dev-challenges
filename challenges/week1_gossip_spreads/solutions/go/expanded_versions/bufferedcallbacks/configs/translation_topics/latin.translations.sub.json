@@ -1,0 +1,63 @@
+{
+  "topic": "latin",
+  "translations": [
+    {
+      "source": "english",
+      "phrases": {
+        "hi": "Salve",
+        "hello": "Salve",
+        "good bye": "Vale",
+        "thank you": "Gratias tibi ago",
+        "please": "Quaeso",
+        "you're welcome": "Gratum",
+        "yes": "Ita",
+        "no": "Minime",
+        "good morning": "Bonum mane",
+        "good night": "Bona nox",
+        "how are you": "Quomodo agitur?",
+        "what is your name": "Quid est nomen tuum?",
+        "my name is": "Nomen mihi est",
+        "nice to meet you": "Te convenire gaudeo",
+        "excuse me": "Ignosce mihi",
+        "sorry": "Me paenitet",
+        "help": "Auxilium",
+        "where is the bathroom": "Ubi est latrina?",
+        "how much does it cost": "Quantum constat?",
+        "i dont understand": "Non intellego",
+        "can you repeat that": "Potesne id repetere?",
+        "i love you": "Te amo",
+        "goodbye": "Vale Vale",
+        "goodbye goodbye": "Vale Vale",
+        "see you later": "Ad postea"
+      }
+    },
+    {
+      "source": "italian",
+      "phrases": {
+        "ciao": "Salve",
+        "arrivederci": "Vale",
+        "grazie": "Gratias tibi ago",
+        "per favore": "Quaeso",
+        "prego": "Gratum",
+        "sì": "Ita",
+        "no": "Minime",
+        "buongiorno": "Bonum mane",
+        "buonanotte": "Bona nox",
+        "come stai?": "Quomodo agitur?",
+        "come ti chiami?": "Quid est nomen tuum?",
+        "mi chiamo": "Nomen mihi est",
+        "piacere di conoscerti": "Te convenire gaudeo",
+        "mi scusi": "Ignosce mihi",
+        "mi dispiace": "Me paenitet",
+        "aiuto": "Auxilium",
+        "dov'è il bagno?": "Ubi est latrina?",
+        "quanto costa?": "Quantum constat?",
+        "non capisco": "Non intellego",
+        "puoi ripetere?": "Potesne id repetere?",
+        "ti amo": "Te amo",
+        "ciao ciao": "Vale Vale",
+        "a dopo": "Ad postea"
+      }
+    }
+  ]
+}

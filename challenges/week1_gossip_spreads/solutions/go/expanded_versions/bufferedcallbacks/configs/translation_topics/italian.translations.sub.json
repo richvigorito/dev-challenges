@@ -1,0 +1,64 @@
+{
+  "topic": "italian",
+  "translations": [
+    {
+      "source": "english",
+      "phrases": {
+        "hi": "Ciao",
+        "hello": "Ciao",
+        "good bye": "Arrivederci",
+        "thank you": "Grazie",
+        "please": "Per favore",
+        "you're welcome": "Prego",
+        "yes": "Sì",
+        "no": "No",
+        "good morning": "Buongiorno",
+        "good night": "Buonanotte",
+        "how are you": "Come stai?",
+        "what is your name": "Come ti chiami?",
+        "my name is": "Mi chiamo",
+        "nice to meet you": "Piacere di conoscerti",
+        "excuse me": "Mi scusi",
+        "sorry": "Mi dispiace",
+        "help": "Aiuto",
+        "where is the bathroom": "Dov'è il bagno?",
+        "how much does it cost": "Quanto costa?",
+        "i dont understand": "Non capisco",
+        "can you repeat that": "Puoi ripetere?",
+        "i love you": "Ti amo",
+        "goodbye": "Ciao Ciao",
+        "goodbye goodbye": "Ciao Ciao",
+        "see you later": "A dopo"
+      }
+    },
+    {
+      "source": "spanish",
+      "phrases": {
+        "hola": "Ciao",
+        "adiós": "Arrivederci",
+        "gracias": "Grazie",
+        "por favor": "Per favore",
+        "de nada": "Prego",
+        "sí": "Sì",
+        "no": "No",
+        "buenos días": "Buongiorno",
+        "buenas noches": "Buonanotte",
+        "¿cómo estás?": "Come stai?",
+        "¿cómo te llamas?": "Come ti chiami?",
+        "me llamo": "Mi chiamo",
+        "mucho gusto": "Piacere di conoscerti",
+        "disculpe": "Mi scusi",
+        "lo siento": "Mi dispiace",
+        "ayuda": "Aiuto",
+        "¿dónde está el baño?": "Dov'è il bagno?",
+        "¿cuánto cuesta?": "Quanto costa?",
+        "no entiendo": "Non capisco",
+        "¿puedes repetir eso?": "Puoi ripetere?",
+        "te amo": "Ti amo",
+        "adiós adiós": "Ciao Ciao",
+        "chao": "Ciao Ciao",
+        "hasta luego": "A dopo"
+      }
+    }
+  ]
+}

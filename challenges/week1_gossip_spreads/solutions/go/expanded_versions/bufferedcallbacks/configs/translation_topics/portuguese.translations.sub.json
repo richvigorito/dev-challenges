@@ -1,0 +1,63 @@
+{
+  "topic": "portuguese",
+  "translations": [
+    {
+      "source": "english",
+      "phrases": {
+        "hi": "Olá",
+        "hello": "Olá",
+        "good bye": "Adeus",
+        "thank you": "Obrigado",
+        "please": "Por favor",
+        "you're welcome": "De nada",
+        "yes": "Sim",
+        "no": "Não",
+        "good morning": "Bom dia",
+        "good night": "Boa noite",
+        "how are you": "Como você está?",
+        "what is your name": "Qual é o seu nome?",
+        "my name is": "Meu nome é",
+        "nice to meet you": "Prazer em conhecê-lo",
+        "excuse me": "Com licença",
+        "sorry": "Desculpe",
+        "help": "Ajuda",
+        "where is the bathroom": "Onde fica o banheiro?",
+        "how much does it cost": "Quanto custa?",
+        "i dont understand": "Eu não entendo",
+        "can you repeat that": "Você pode repetir isso?",
+        "i love you": "Eu te amo",
+        "goodbye": "Adeus Adeus",
+        "goodbye goodbye": "Adeus Adeus",
+        "see you later": "Até mais tarde"
+      }
+    },
+    {
+      "source": "spanish",
+      "phrases": {
+        "hola": "Olá",
+        "adiós": "Adeus",
+        "gracias": "Obrigado",
+        "por favor": "Por favor",
+        "de nada": "De nada",
+        "sí": "Sim",
+        "no": "Não",
+        "buenos días": "Bom dia",
+        "buenas noches": "Boa noite",
+        "¿cómo estás?": "Como você está?",
+        "¿cómo te llamas?": "Qual é o seu nome?",
+        "me llamo": "Meu nome é",
+        "mucho gusto": "Prazer em conhecê-lo",
+        "disculpe": "Com licença",
+        "lo siento": "Desculpe",
+        "ayuda": "Ajuda",
+        "¿dónde está el baño?": "Onde fica o banheiro?",
+        "¿cuánto cuesta?": "Quanto custa?",
+        "no entiendo": "Eu não entendo",
+        "¿puedes repetir eso?": "Você pode repetir isso?",
+        "te amo": "Eu te amo",
+        "adiós adiós": "Adeus Adeus",
+        "hasta luego": "Até mais tarde"
+      }
+    }
+  ]
+}
