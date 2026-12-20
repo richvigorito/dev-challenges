@@ -1,0 +1,35 @@
+{
+  "topic": "french",
+  "translations": [
+    {
+      "source": "english",
+      "phrases": {
+        "hi": "Bonjour",
+        "hello": "Bonjour",
+        "good bye": "Au revoir",
+        "thank you": "Merci",
+        "please": "S'il vous plaît",
+        "you're welcome": "De rien",
+        "yes": "Oui",
+        "no": "Non",
+        "good morning": "Bonjour",
+        "good night": "Bonne nuit",
+        "how are you": "Comment ça va?",
+        "what is your name": "Comment vous appelez-vous?",
+        "my name is": "Je m'appelle",
+        "nice to meet you": "Enchanté",
+        "excuse me": "Excusez-moi",
+        "sorry": "Désolé",
+        "help": "Aidez-moi",
+        "where is the bathroom": "Où sont les toilettes?",
+        "how much does it cost": "Combien ça coûte?",
+        "i dont understand": "Je ne comprends pas",
+        "can you repeat that": "Pouvez-vous répéter?",
+        "i love you": "Je t'aime",
+        "goodbye": "Au revoir Au revoir",
+        "goodbye goodbye": "Au revoir Au revoir",
+        "see you later": "À plus tard"
+      }
+    }
+  ]
+}

@@ -1,32 +1,33 @@
 package main
 
 import (
-  "fmt"
-  "net"
-  "os"
-  "sync"
+	"fmt"
+	"net"
+	"os"
+	"strconv"
+	"sync"
 )
 
 type PubSubServer struct {
-  subscribers map[net.Conn]bool
-  mu         sync.Mutex
+	subscribers map[net.Conn]bool
+	mu          sync.Mutex
 }
 
 func NewPubSubServer() *PubSubServer {
-  return &PubSubServer{
-    subscribers: make(map[net.Conn]bool),
-  }
+	return &PubSubServer{
+		subscribers: make(map[net.Conn]bool),
+	}
 }
 
 func (server *PubSubServer) handleClient(conn net.Conn) {
-  defer conn.Close()
+	defer conn.Close()
 
- 	// Register new subscriber
+	// Register new subscriber
 	server.mu.Lock()
 	server.subscribers[conn] = true
 	server.mu.Unlock()
 
-  fmt.Printf("New subscriber connected: %s\n", conn.RemoteAddr())
+	fmt.Printf("New subscriber connected: %s\n", conn.RemoteAddr())
 
 	// Keep the connection open and listen for incoming data from the client
 	for {
@@ -38,29 +39,29 @@ func (server *PubSubServer) handleClient(conn net.Conn) {
 		}
 	}
 
-  server.mu.Lock()
-  delete(server.subscribers, conn)
-  server.mu.Unlock()
+	server.mu.Lock()
+	delete(server.subscribers, conn)
+	server.mu.Unlock()
 }
 
 func (server *PubSubServer) broadcastMessage(message string) {
-  server.mu.Lock()
-  defer server.mu.Unlock()
+	server.mu.Lock()
+	defer server.mu.Unlock()
 
-  for conn := range server.subscribers {
-    _, err := conn.Write([]byte(message))
-    if err != nil {
-      fmt.Println("Err sending message:", err)
-      conn.Close()
-      delete(server.subscribers, conn)
+	for conn := range server.subscribers {
+		_, err := conn.Write([]byte(message))
+		if err != nil {
+			fmt.Println("Err sending message:", err)
+			conn.Close()
+			delete(server.subscribers, conn)
 
-    }
-  }
+		}
+	}
 }
 
 func (server *PubSubServer) run(host string, port int) {
 	// incoming connections
-	listenAddress := fmt.Sprintf("%s:%d", host, port)
+	listenAddress := net.JoinHostPort(host, strconv.Itoa(port))
 	ln, err := net.Listen("tcp", listenAddress)
 	if err != nil {
 		fmt.Println("Error starting server:", err)
@@ -94,4 +95,3 @@ func main() {
 		pubsubServer.broadcastMessage(message)
 	}
 }
-  
