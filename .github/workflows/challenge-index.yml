@@ -1,0 +1,34 @@
+name: Check Challenge Index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'challenges/**'
+      - '.github/scripts/check_challenge_index.py'
+      - '.github/scripts/test_challenge_index.py'
+      - '.github/workflows/challenge-index.yml'
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'challenges/**'
+      - '.github/scripts/check_challenge_index.py'
+      - '.github/scripts/test_challenge_index.py'
+      - '.github/workflows/challenge-index.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  challenge-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check challenge index
+        run: python3 .github/scripts/check_challenge_index.py
+
+      - name: Test checker
+        run: python3 -m unittest discover -s .github/scripts -p 'test_*.py'
